@@ -1,0 +1,5 @@
+# Homework 2 dependencies
+numpy>=1.24
+matplotlib>=3.7
+torch>=2.0
+jupyter>=1.0

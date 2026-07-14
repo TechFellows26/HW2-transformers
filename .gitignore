@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+hw2_certificate_*.pt
+gpt_model.pt
+.DS_Store
