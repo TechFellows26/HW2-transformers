@@ -46,7 +46,7 @@ character-level ones, so only compare models using the same tokenizer.
 | **Part 2** | Attention | Build **softmax**, then self-attention in small steps — **scores** and the **head** (causal mask provided) — and visualize the attention matrix. |
 | **Part 3** | Building the Transformer | Positional embeddings and the **decoder block** (Add & Norm + residuals, reusing your MLP), stacked into a **GPT**. |
 | **Part 4** | Training a Transformer | Train your GPT, **beat** the Part 1 baseline on perplexity, generate a story, and **create a submission file** to upload. |
-| **Part 5** | Fine-tuning *(bonus)* | Fine-tune the real **Qwen3-0.6B** with HuggingFace + LoRA to chat in **Arabizi**, on a dataset we generated for you with GPT (bundled in `data/arabizi_data.jsonl`). |
+| **Part 5** | Fine-tuning *(bonus)* | Fine-tune the real **Qwen3-1.7B** with HuggingFace + LoRA to chat in **Arabizi**, on a dataset we generated for you with GPT (bundled in `data/arabizi_data.jsonl`). |
 
 > **Part 5 is a bonus capstone** that switches from building-from-scratch to the
 > real-world *pretrain → fine-tune* workflow. It needs a **GPU** (Google Colab's free tier
